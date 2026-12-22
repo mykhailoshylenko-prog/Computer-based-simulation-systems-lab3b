@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!DOCTYPE search SYSTEM "behaviorsearch.dtd">
+<search>
+<bsearchVersionNumber>1.00</bsearchVersionNumber>
+<modelInfo>
+<modelFile>/home/pi/tools/NetLogo-6.4.0-64/models/IABM Textbook/chapter 3/Segregation Extensions/Segregation Simple Extension 1.nlogo</modelFile>
+<modelSetupCommands>setup</modelSetupCommands>
+<modelStepCommands>go</modelStepCommands>
+<modelStopCondition>all? turtles [happy?]</modelStopCondition>
+<modelStepLimit>100</modelStepLimit>
+<modelMetricReporter>percent-similar</modelMetricReporter>
+<modelMeasureIf>true</modelMeasureIf>
+</modelInfo>
+<fitnessInfo>
+<fitnessMinimized>false</fitnessMinimized>
+<fitnessCollecting>AT_FINAL_STEP</fitnessCollecting>
+<fitnessSamplingReplications>3</fitnessSamplingReplications>
+<fitnessCombineReplications>MEAN</fitnessCombineReplications>
+</fitnessInfo>
+<searchSpace>
+<paramSpec>["number" [500 100 2400]]</paramSpec>
+<paramSpec>["%-similar-wanted" [10 5 85]]</paramSpec>
+<paramSpec>["number-of-ethnicities" [2 1 5]]</paramSpec>
+</searchSpace>
+<searchMethod type="RandomSearch"/>
+<chromosomeRepresentation type="GrayBinaryChromosome"/>
+<caching>true</caching>
+<evaluationLimit>180</evaluationLimit>
+<bestCheckingNumReplications>5</bestCheckingNumReplications>
+</search>
